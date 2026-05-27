@@ -1,0 +1,6 @@
+{
+  "name": "Nkqubela Izwi",
+  "description": "South African Customer & Citizen Voice Platform. Listening, translating, and generating responses in 12 official South African languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
